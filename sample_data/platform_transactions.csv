@@ -1,0 +1,6 @@
+transaction_id,customer_id,amount,transaction_date,type
+TXN001,C001,100.0,2026-03-30,payment
+TXN002,C002,250.75,2026-03-31,payment
+TXN003,C003,499.99,2026-03-31,payment
+TXN004,C004,1000.0,2026-03-31,payment
+TXN005,C005,150.5,2026-03-31,refund

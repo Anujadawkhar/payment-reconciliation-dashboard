@@ -1,0 +1,6 @@
+transaction_id,customer_id,issue
+TXN002,C002,Minor rounding mismatch
+TXN003,C003,Settlement in following month
+TXN004,C004,Duplicate settlement record
+TXN004,C004,Duplicate settlement record
+TXN005,C005,"Missing bank settlement, Refund without original transaction"
